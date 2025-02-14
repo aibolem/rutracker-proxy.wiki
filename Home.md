@@ -22,4 +22,4 @@
 [deb x64 🔽](https://github.com/aibolem/rutracker-proxy/releases/download/v0.2.3/rto-proxy_0.2.3_amd64.deb)
 
 
-uРАჼCКОЛЯR₾ი©Å (იკაკო ბ. ყოჩაღი)
+uРАჼCКОЛЯR₾ი©Å (თქვენი bონაჼორჩი ლი იკაკო ბ. ყოჩაღი)
